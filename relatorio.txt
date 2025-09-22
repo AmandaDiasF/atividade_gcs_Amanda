@@ -1,5 +1,8 @@
 ﻿Gerenciamento de Configuração de Software (GCS) é a prática de controlar e organizar mudanças em projetos de software.
 Podemos fazer isso de forma eficiente ao utilizar alguns aplicativos e ao visionarmos o código, fazendo com que o projeto
-
 possua uma linha do tempo a cada commit o que facilita caso algum bug ou inconsistência ocorra no código.
+Sobre a parte de experiência, ter uma forma adequada para controle do projeto, ajuda na padronização, e a correção de erros de forma eficiente
+sem que isso interfira de modo a prejudicar o tempo de resposta, assim como facilita o controle de quem possui acesso ao código, e tem um registro
+do que cada pessoa envolvida no projeto fez. O que torna o trabalho mais seguro.
+
 
